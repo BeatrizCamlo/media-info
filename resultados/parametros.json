@@ -1,0 +1,31 @@
+{
+  "semente_inicial": 42,
+  "sementes": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "execucoes": 5,
+  "regulamentacao": "ambas",
+  "num_usuarios": 300,
+  "num_conteudos": 200,
+  "max_steps": 200,
+  "acao": "remocao",
+  "prob_deteccao": 0.8,
+  "prob_falso_positivo": 0.02,
+  "prob_publicacao": 0.05,
+  "prob_publicar_nocivo": 0.2,
+  "fator_rebaixamento": 0.1,
+  "tamanho_feed": 5,
+  "escala_feed": 0.35,
+  "ruido_publicacao": 0.05,
+  "k_clusters": 4,
+  "raio_atracao": 0.4,
+  "raio_repulsao": 1.0,
+  "taxa_aprendizado": 0.05,
+  "limiar_agressividade": 0.6,
+  "limiar_extremo": 0.5,
+  "gif": true
+}
